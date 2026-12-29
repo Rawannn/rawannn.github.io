@@ -1,0 +1,56 @@
+{
+  "games": [
+    {
+      "id": "cuppery",
+      "nameAr": "كم صح؟",
+      "nameEn": "Cuppery",
+      "textAr": "بدّل الكاسات وخمّن الترتيب",
+      "textEn": "Swap the cups, guess the order",
+      "icon": "icons/cuppery.png",
+      "color": "#5B2A91",
+      "appStore": "6849367324",
+      "inAppStore": true,
+      "googlePlay": "com.alhalwan.cuppery",
+      "inGooglePlay": false
+    },
+    {
+      "id": "parkery",
+      "nameAr": "Parkery",
+      "nameEn": "Parkery",
+      "textAr": "طلّع السيارة الحمراء من الزحمة",
+      "textEn": "Get the red car out of the jam",
+      "icon": "icons/parkery.png",
+      "color": "#1F7F75",
+      "appStore": "6838915315",
+      "inAppStore": true,
+      "googlePlay": "com.alhalwan.parkery",
+      "inGooglePlay": true
+    },
+    {
+      "id": "slicery",
+      "nameAr": "Slicery",
+      "nameEn": "Slicery",
+      "textAr": "رتّب الشرائح واخبز الكيك",
+      "textEn": "Match the slices, bake the cake",
+      "icon": "icons/slicery.png",
+      "color": "#C22F62",
+      "appStore": "6840456010",
+      "inAppStore": false,
+      "googlePlay": "com.alhalwan.slicery",
+      "inGooglePlay": true
+    },
+    {
+      "id": "letter",
+      "nameAr": "حرف وحكاية",
+      "nameEn": "Letter & Story",
+      "textAr": "حروف عربي وإنجليزي للصغار",
+      "textEn": "Letters and stories for little ones",
+      "icon": "icons/letter.png",
+      "color": "#CB4430",
+      "appStore": "6839396119",
+      "inAppStore": true,
+      "googlePlay": "com.harfhikaya.letterandstory",
+      "inGooglePlay": true
+    }
+  ]
+}
